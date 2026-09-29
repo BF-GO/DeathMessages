@@ -37,24 +37,24 @@ public class CommandVersion extends DeathMessagesCommand {
         ComponentUtil.sendMessage(sender, message);
 
         if (true) return; // TODO: refactor updater
-        ComponentUtil.sendMessage(sender, Component.text("Checking update..."));
+        ComponentUtil.sendMessage(sender, Component.text("Проверка обновлений..."));
         Updater.checkUpdate();
         switch (Updater.shouldUpdate) {
             case 0:
-                ComponentUtil.sendMessage(sender, Component.text("Great! You are using the latest version.", NamedTextColor.GREEN));
+                ComponentUtil.sendMessage(sender, Component.text("Установлена последняя версия.", NamedTextColor.GREEN));
                 break;
             case 1:
-                ComponentUtil.sendMessage(sender, Component.text().append(Component.text("Find a new version! Click to download: https://github.com/Winds-Studio/DeathMessages/releases", NamedTextColor.YELLOW))
+                ComponentUtil.sendMessage(sender, Component.text().append(Component.text("Доступна новая версия: https://github.com/Winds-Studio/DeathMessages/releases", NamedTextColor.YELLOW))
                         .appendNewline()
                         .append(Component.text()
-                                .append(Component.text("Current Version: ", NamedTextColor.YELLOW))
+                                .append(Component.text("Текущая версия: ", NamedTextColor.YELLOW))
                                 .append(Component.text(Updater.nowVer))
-                                .append(Component.text(" | Latest Version: ", NamedTextColor.YELLOW))
+                                .append(Component.text(" | Последняя версия: ", NamedTextColor.YELLOW))
                                 .append(Component.text(Updater.latest))
                                 .build()).build());
                 break;
             case -1:
-                ComponentUtil.sendMessage(sender, Component.text("Failed to check update!", NamedTextColor.RED));
+                ComponentUtil.sendMessage(sender, Component.text("Не удалось проверить обновления.", NamedTextColor.RED));
                 break;
         }
     }

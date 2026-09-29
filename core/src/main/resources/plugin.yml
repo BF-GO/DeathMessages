@@ -29,8 +29,8 @@ libraries:
   - ${depAdventureKey}
 commands:
   deathmessages:
-    description: Main DeathMessages command
+    description: Основная команда DeathMessages
     aliases: [ dm ]
   deathmessagestoggle:
-    description: Alias for /dm toggle in one command
+    description: Быстрое переключение сообщений о смерти
     aliases: [ dmt, dmtoggle ]

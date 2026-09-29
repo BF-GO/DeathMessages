@@ -43,31 +43,31 @@ Entities:
   # Below is an basic example of the structure of this section. You can use any death-type like in PlayerDeathMessages.yml
   wolf:
     Tamed:
-      - "%killer% killed %owner%'s %entity%"
+      - "%killer% отправил питомца игрока %owner% (%entity%) на возрождение"
     Projectile-Arrow:
-      - "%killer% 360'd Y Y'd a poor little doggy using %weapon%"
+      - "%killer% попал стрелой по волку, используя %weapon%"
     Weapon:
-      - "%killer% murdered a dog using %weapon%"
+      - "%killer% одолел волка с помощью %weapon%"
     Melee:
-      - "%killer% killed a random dog"
+      - "%killer% сразил волка в ближнем бою"
     Void:
-      - "%killer% pushed a random dog into the void"
+      - "%killer% отправил волка в пустоту"
     TNT:
-      - "%killer% blew up a dog!"
+      - "%killer% взорвал волка динамитом"
     Respawn-Anchor:
-      - "%killer% blew up a dog using a respawn-anchor"
+      - "%killer% взорвал волка якорем возрождения"
   enderdragon:
     Projectile-Arrow:
-      - "%killer% 360'd Y Y'd the &6&lEnder Dragon &cusing %weapon%"
+      - "%killer% подстрелил &6&lДракона Края &cс помощью %weapon%"
     Melee:
-      - "The Ender Dragon was taken down by %killer%!"
+      - "%killer% победил &6&lДракона Края&c!"
 
 # Mythic-Mob Entities https://mythiccraft.io/index.php?resources/mythicmobs.1/
 Mythic-Mobs-Entities:
   SkeletalMinion:
     Melee:
-      - "%killer% killed skele boss %entity_display% with their bare hands"
+      - "%killer% одолел босса %entity_display% голыми руками"
     Weapon:
-      - "%killer% destroyed the boss mob %entity_display% with %weapon%"
+      - "%killer% победил босса %entity_display% с помощью %weapon%"
     TNT:
-      - "%killer% blew up the boss mob %entity_display% with TNT"
+      - "%killer% взорвал босса %entity_display% динамитом"

@@ -59,7 +59,7 @@ public class DeathMessages extends JavaPlugin {
         initOnlinePlayers();
         checkGameRules();
 
-        ComponentUtil.sendConsoleMessage(Component.text("DeathMessages " + instance.getDescription().getVersion() + " successfully loaded!", NamedTextColor.GOLD));
+        ComponentUtil.sendConsoleMessage(Component.text("DeathMessages " + instance.getDescription().getVersion() + " успешно загружен!", NamedTextColor.GOLD));
         if (false) checkUpdate(); // TODO: refactor updater
     }
 
