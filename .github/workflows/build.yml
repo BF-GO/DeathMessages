@@ -6,7 +6,11 @@ on:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: >-
+      ${{ github.event_name == 'push' && github.actor == 'BF-GO' &&
+          vars.FI_HOME_CI == 'enabled' &&
+          fromJSON('["self-hosted","linux","x64","fi-home-01"]') ||
+          'ubuntu-latest' }}
     if: "github.actor != 'dependabot[bot]'"
     steps:
       - name: Checkout Repository
